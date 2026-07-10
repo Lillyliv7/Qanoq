@@ -62,7 +62,6 @@ class _settingsPageState extends State<settingsPage> {
                 style: TextStyle(color: uiColor),
                 underline: Container(height: 2, color: uiColor),
                 onChanged: (String? value) {
-                  // This is called when the user selects an item.
                   setState(() {
                     languageDropdown = value!;
                     preferences.setString('Language', languageDropdown);

@@ -8,6 +8,7 @@
     "analyzer.enter-word": "Enter a full word",
     "analyzer.no-analyses": "No analyses",
     "analyzer.title": "Word Lookup",
+    "analyzer.htr-description": "A valency reducing affix with multiple forms",
     "tables.noun.title": "Nouns",
     "tables.noun.singular": "Singular",
     "tables.noun.plural": "Plural",

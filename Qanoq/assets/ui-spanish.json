@@ -8,6 +8,7 @@
     "analyzer.enter-word": "Introduzca una palabra completa",
     "analyzer.no-analyses": "Sin análisis",
     "analyzer.title": "Búsqueda de Palabras",
+    "analyzer.htr-description": "A valency reducing affix with multiple forms",
     "tables.noun.title": "Sustantivos",
     "tables.noun.singular": "Singular",
     "tables.noun.plural": "Plural",

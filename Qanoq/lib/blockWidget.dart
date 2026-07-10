@@ -26,6 +26,7 @@ Future<String?> getTooltipText(Morpheme morph) async {
     if (res == null) return '?';
     try {
       final data = jsonDecode(res);
+      print(data['htr']);
       final meanings = (data['meanings'] as List?)
           ?.map((e) => e.toString())
           .join('\n')
@@ -130,6 +131,11 @@ class _MorphBlock extends StatelessWidget {
           if (analyzerToMofo(morpheme.form, morpheme.join) != morpheme.form) {
             launchUrl(
               Uri.parse(getMofoLink(morpheme)),
+              mode: LaunchMode.externalApplication,
+            );
+          } else if (morpheme.form == 'HTR') {
+            launchUrl(
+              Uri.parse('https://mofo.oqa.dk/Tags/List/gram/htr'),
               mode: LaunchMode.externalApplication,
             );
           }
