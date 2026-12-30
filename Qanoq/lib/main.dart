@@ -34,7 +34,7 @@ class MyApp extends StatelessWidget {
         builder: (context, snapshot) {
         darkModeBoolValue = snapshot.data!;
         return MaterialApp(
-          title: 'Kalaallisut Dictionary',
+          title: 'Qanoq',
           theme: ThemeData(
             colorScheme: ColorScheme.fromSeed(
               seedColor: uiColor,

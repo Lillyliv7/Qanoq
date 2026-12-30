@@ -6,6 +6,7 @@ import 'package:url_launcher/url_launcher.dart';
 import 'analyzer.dart';
 import 'dictionary.dart';
 import 'mofo.dart';
+import 'variables.dart';
 
 String getBlockText(Morpheme morph) {
   if (morph.type == 'end') {
@@ -15,6 +16,9 @@ String getBlockText(Morpheme morph) {
 }
 
 Future<String?> getTooltipText(Morpheme morph) async {
+  if (morph.form == 'HTR') {
+    return uiStrings['analyzer.htr-description'];
+  }
   if (morph.type == 'root') {
     return dictionarySearchType(morph.join, morph.form).join('\n');
   }
