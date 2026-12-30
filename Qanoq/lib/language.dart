@@ -1,18 +1,26 @@
 import 'dart:convert';
 
+import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 
 import 'variables.dart';
 
+final ValueNotifier<int> languageRevision = ValueNotifier(0);
+
 Future<void> changeLanguage(String? language) async {
+  String? uiStringsPath;
   switch (language) {
-    case "English": {
-      final String uiStringsStr = await rootBundle.loadString('assets/ui-english.json');
-      uiStrings = jsonDecode(uiStringsStr);
-    }
-    case "Español": {
-      final String uiStringsStr = await rootBundle.loadString('assets/ui-spanish.json');
-      uiStrings = jsonDecode(uiStringsStr);
-    }
+    case "English":
+      uiStringsPath = 'assets/ui-english.json';
+    case "Español":
+      uiStringsPath = 'assets/ui-spanish.json';
   }
+
+  if (uiStringsPath == null) {
+    return;
+  }
+
+  final String uiStringsStr = await rootBundle.loadString(uiStringsPath);
+  uiStrings = jsonDecode(uiStringsStr);
+  languageRevision.value++;
 }

@@ -7,6 +7,7 @@ import 'dart:convert';
 
 import 'analyzer.dart';
 import 'dictionary.dart';
+import 'language.dart';
 import 'variables.dart';
 import 'settings.dart';
 
@@ -57,6 +58,24 @@ class app extends StatefulWidget {
 
 class _appState extends State<app> {
   @override
+  void initState() {
+    super.initState();
+    languageRevision.addListener(_onLanguageChanged);
+  }
+
+  void _onLanguageChanged() {
+    if (mounted) {
+      setState(() {});
+    }
+  }
+
+  @override
+  void dispose() {
+    languageRevision.removeListener(_onLanguageChanged);
+    super.dispose();
+  }
+
+  @override
   Widget build(BuildContext context) {
     return DefaultTabController(
       length: 4,
@@ -78,11 +97,11 @@ class _appState extends State<app> {
                 Expanded(
                   child: TabBarView(
                     children: [
-                      const analyzerPage(),
-                      const dictionaryPage(),
+                      analyzerPage(),
+                      dictionaryPage(),
                       // const taggingPage(),
-                      const tablePage(),
-                      const settingsPage(),
+                      tablePage(),
+                      settingsPage(),
                     ],
                   ),
                 ),

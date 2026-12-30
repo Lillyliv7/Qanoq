@@ -61,11 +61,17 @@ class _settingsPageState extends State<settingsPage> {
                 elevation: 16,
                 style: TextStyle(color: uiColor),
                 underline: Container(height: 2, color: uiColor),
-                onChanged: (String? value) {
+                onChanged: (String? value) async {
+                  if (value == null) {
+                    return;
+                  }
+                  await changeLanguage(value);
+                  if (!mounted) {
+                    return;
+                  }
                   setState(() {
-                    languageDropdown = value!;
+                    languageDropdown = value;
                     preferences.setString('Language', languageDropdown);
-                    changeLanguage(languageDropdown);
                   });
                 },
                 items: languagesList.map<DropdownMenuItem<String>>((
