@@ -13,6 +13,7 @@ var kalEngObj;
 var uiStrings;
 var preferences;
 var endings;
+var roots;
 List<CacheEntry> cache = [];
 var uiColor = Colors.green;
 StreamController<bool> darkModeStream = StreamController();
@@ -34,6 +35,9 @@ Future<bool> loadDatabases() async {
 
   final String endingsStr = await rootBundle.loadString('assets/endings.json');
   endings = jsonDecode(endingsStr);
+
+  final String rootsStr = await rootBundle.loadString('assets/roots.json');
+  roots = jsonDecode(rootsStr);
 
   preferences = await SharedPreferences.getInstance();
 

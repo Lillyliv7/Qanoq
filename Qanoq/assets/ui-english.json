@@ -15,6 +15,7 @@
     "grammar.noun": "Noun",
     "grammar.verb": "Verb",
     "grammar.unknown": "Unknown",
+    "grammar.root_unknown": "Unknown root. Please message me on Discord explaining the issue",
     "grammar.root": "Root",
     "grammar.ending": "Ending",
     "grammar.clitic": "Enclitic",

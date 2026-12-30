@@ -70,6 +70,7 @@ flutter:
     - assets/ui-english.json
     - assets/ui-spanish.json
     - assets/endings.json
+    - assets/roots.json
   #   - images/a_dot_burr.jpeg
   #   - images/a_dot_ham.jpeg
 

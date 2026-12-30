@@ -16,6 +16,7 @@
     "grammar.verb": "Verbo",
     "grammar.unknown": "Desconocido",
     "grammar.root": "Raíz",
+    "grammar.root_unknown": "Raíz desconocida. Por favor mándame un mensaje por Discord explicando la problema",
     "grammar.ending": "Final",
     "grammar.clitic": "Enclítico",
     "Noun -> Verb": "Sustantivo -> Verbo",

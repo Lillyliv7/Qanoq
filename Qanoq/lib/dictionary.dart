@@ -58,6 +58,18 @@ List<String> dictionarySearchType(String type, String term) {
     }
   }
 
+  if (done.isEmpty) {
+    for (int i = 0; i < roots['roots'].length; i++) {
+      if (roots['roots'][i]['form'] == term.toLowerCase()) {
+        done.add(roots['roots'][i]['meaning']);
+      }
+    }
+  }
+
+  if (done.isEmpty) {
+    done.add(uiStrings['grammar.root_unknown']);
+  }
+
   return done;
 }
 

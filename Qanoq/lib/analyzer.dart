@@ -220,7 +220,7 @@ class _analyzerPageState extends State<analyzerPage>
     );
   }
 
-  void _searchDictionary() {
+  void _analyze() {
     setState(() {
       _cleanedAnalyses = [];
     });
@@ -323,7 +323,8 @@ class _analyzerPageState extends State<analyzerPage>
                       ),
                       const SizedBox(width: 15),
                       ElevatedButton(
-                        onPressed: _searchDictionary,
+                        onPressed: _analyze
+                    ,
                         style: ElevatedButton.styleFrom(
                           fixedSize: const Size(50, 50),
                           padding: EdgeInsets.zero,
