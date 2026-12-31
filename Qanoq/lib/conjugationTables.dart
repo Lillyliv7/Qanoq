@@ -16,14 +16,23 @@ Widget createTable(String title) {
         for (int j = 0; j < endings["tables"][i]["geometry"][1]; j++) {
           rows.add(TableRow(children: [
             for (int k = 0; k < endings["tables"][i]["geometry"][0]; k++)
-              for (int l = 0; l < endings["endings"].length; l++)
-                if (endings["endings"][l]["tag"] == endings["tables"][i]["table"][k]["contents"][j])
-                  Text(endings["endings"][l]["mofo"]),
+              if (!endings["tables"][i]["table"][k][j].startsWith("endings"))
+                Text(uiStrings[endings["tables"][i]["table"][k][j]])
+              else
+                for (int l = 0; l < endings["endings"].length; l++)
+                  if (endings["endings"][l]["tag"] == endings["tables"][i]["table"][k][j])
+                    Text(endings["endings"][l]["mofo"]),
+                
           ]));
         }
       }
     }
-    return Table(children: rows);
+    return Table(
+      border: TableBorder.all(),
+      defaultColumnWidth: const IntrinsicColumnWidth(),
+      
+      children: rows,
+    );
 }
 
 class _tablePageState extends State<tablePage> with AutomaticKeepAliveClientMixin<tablePage> {

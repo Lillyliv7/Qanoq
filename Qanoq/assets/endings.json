@@ -469,34 +469,41 @@
     "tables": [
         {
             "title": "tables.noun.title",
-            "geometry": [2, 8],
+            "geometry": [3, 9],
             "table": [
-                {
-                    "title": "tables.noun.singular",
-                    "contents": [
-                        "endings.noun.abs.sg",
-                        "endings.noun.erg.sg",
-                        "endings.noun.loc.sg",
-                        "endings.noun.all.sg",
-                        "endings.noun.abl.sg",
-                        "endings.noun.ins.sg",
-                        "endings.noun.equ.sg",
-                        "endings.noun.via.sg"
-                    ]
-                },
-                {
-                    "title": "tables.noun.plural",
-                    "contents": [
-                        "endings.noun.abs.pl",
-                        "endings.noun.erg.pl",
-                        "endings.noun.loc.pl",
-                        "endings.noun.all.pl",
-                        "endings.noun.abl.pl",
-                        "endings.noun.ins.pl",
-                        "endings.noun.equ.pl",
-                        "endings.noun.via.pl"
-                    ]
-                }
+                [
+                    "tables.noun.title",
+                    "grammar.abs",
+                    "grammar.erg",
+                    "grammar.loc",
+                    "grammar.all",
+                    "grammar.abl",
+                    "grammar.ins",
+                    "grammar.equ",
+                    "grammar.via"
+                ],
+                [
+                    "tables.noun.singular",
+                    "endings.noun.abs.sg",
+                    "endings.noun.erg.sg",
+                    "endings.noun.loc.sg",
+                    "endings.noun.all.sg",
+                    "endings.noun.abl.sg",
+                    "endings.noun.ins.sg",
+                    "endings.noun.equ.sg",
+                    "endings.noun.via.sg"
+                ],
+                [
+                    "tables.noun.plural",
+                    "endings.noun.abs.pl",
+                    "endings.noun.erg.pl",
+                    "endings.noun.loc.pl",
+                    "endings.noun.all.pl",
+                    "endings.noun.abl.pl",
+                    "endings.noun.ins.pl",
+                    "endings.noun.equ.pl",
+                    "endings.noun.via.pl"
+                ]
             ]
         }
     ]
