@@ -466,8 +466,8 @@
             "mofo": "V{(p)pat}"
         }
     ],
-    "tables": {
-        "noun": {
+    "tables": [
+        {
             "title": "tables.noun.title",
             "geometry": [2, 8],
             "table": [
@@ -499,5 +499,5 @@
                 }
             ]
         }
-    }
+    ]
 }
