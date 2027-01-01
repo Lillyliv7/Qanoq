@@ -465,6 +465,46 @@
             "analyzer": "V + Int + 3Pl",
             "mofo": "V{(p)pat}"
         },
+        {
+            "tag": "endings.verb.int.2sg-1sg",
+            "analyzer": "V + Int + 2Sg + 1SgO",
+            "mofo": "V{vinga}"
+        },
+        {
+            "tag": "endings.verb.int.2sg-3sg",
+            "analyzer": "V + Int + 2Sg + 3SgO",
+            "mofo": "V{viuk}"
+        },
+        {
+            "tag": "endings.verb.int.2sg-1pl",
+            "analyzer": "V + Int + 2Sg + 1PlO",
+            "mofo": "V{visigut}"
+        },
+        {
+            "tag": "endings.verb.int.2sg-3pl",
+            "analyzer": "V + Int + 2Sg + 3PlO",
+            "mofo": "V{vigit}"
+        },
+        {
+            "tag": "endings.verb.int.2pl-1sg",
+            "analyzer": "V + Int + 2Pl + 1SgO",
+            "mofo": "V{visinga}"
+        },
+        {
+            "tag": "endings.verb.int.2pl-3sg",
+            "analyzer": "V + Int + 2Pl + 3SgO",
+            "mofo": "V{visiuk}"
+        },
+        {
+            "tag": "endings.verb.int.2pl-1pl",
+            "analyzer": "V + Int + 2Pl + 1PlO",
+            "mofo": "V{visigut}"
+        },
+        {
+            "tag": "endings.verb.int.2pl-3pl",
+            "analyzer": "V + Int + 2Pl + 3PlO",
+            "mofo": "V{visigik}"
+        },
 
 
         {
@@ -873,6 +913,216 @@
                     "endings.verb.con.2pl",
                     "endings.verb.con.3pl",
                     "endings.verb.con.4pl"
+                ]
+            ]
+        },
+        {
+            "title": "tables.verb.ind.transitive",
+            "geometry": [9, 9],
+            "table": [
+                [
+                    "tables.verb.ind",
+                    "grammar.1sg-obj",
+                    "grammar.2sg-obj",
+                    "grammar.3sg-obj",
+                    "grammar.4sg-obj",
+                    "grammar.1pl-obj",
+                    "grammar.2pl-obj",
+                    "grammar.3pl-obj",
+                    "grammar.4pl-obj"
+                ],
+                [
+                    "grammar.1sg-subj",
+                    "tables.verb.empty",
+                    "endings.verb.ind.1sg-2sg",
+                    "endings.verb.ind.1sg-3sg",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "endings.verb.ind.1sg-2pl",
+                    "endings.verb.ind.1sg-3pl",
+                    "tables.verb.empty"
+                ],
+                [
+                    "grammar.2sg-subj",
+                    "endings.verb.ind.2sg-1sg",
+                    "tables.verb.empty",
+                    "endings.verb.ind.2sg-3sg",
+                    "tables.verb.empty",
+                    "endings.verb.ind.2sg-1pl",
+                    "tables.verb.empty",
+                    "endings.verb.ind.2sg-3pl",
+                    "tables.verb.empty"
+                ],
+                [
+                    "grammar.3sg-subj",
+                    "endings.verb.ind.3sg-1sg",
+                    "endings.verb.ind.3sg-2sg",
+                    "endings.verb.ind.3sg-3sg",
+                    "tables.verb.empty",
+                    "endings.verb.ind.3sg-1pl",
+                    "endings.verb.ind.3sg-2pl",
+                    "endings.verb.ind.3sg-3pl",
+                    "tables.verb.empty"
+                ],
+                [
+                    "grammar.4sg-subj",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "tables.verb.empty"
+                ],
+                [
+                    "grammar.1pl-subj",
+                    "tables.verb.empty",
+                    "endings.verb.ind.1pl-2sg",
+                    "endings.verb.ind.1pl-3sg",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "endings.verb.ind.1pl-2pl",
+                    "endings.verb.ind.1pl-3pl",
+                    "tables.verb.empty"
+                ],
+                [
+                    "grammar.2pl-subj",
+                    "endings.verb.ind.2pl-1sg",
+                    "tables.verb.empty",
+                    "endings.verb.ind.2pl-3sg",
+                    "tables.verb.empty",
+                    "endings.verb.ind.2pl-1pl",
+                    "tables.verb.empty",
+                    "endings.verb.ind.2pl-3pl",
+                    "tables.verb.empty"
+                ],
+                [
+                    "grammar.3pl-subj",
+                    "endings.verb.ind.3pl-1sg",
+                    "endings.verb.ind.3pl-2sg",
+                    "endings.verb.ind.3pl-3sg",
+                    "tables.verb.empty",
+                    "endings.verb.ind.3pl-1pl",
+                    "endings.verb.ind.3pl-2pl",
+                    "endings.verb.ind.3pl-3pl",
+                    "tables.verb.empty"
+                ],
+                [
+                    "grammar.4pl-subj",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "tables.verb.empty"
+                ]
+            ]
+        },
+        {
+            "title": "tables.verb.int.transitive",
+            "geometry": [9, 9],
+            "table": [
+                [
+                    "tables.verb.int",
+                    "grammar.1sg-obj",
+                    "grammar.2sg-obj",
+                    "grammar.3sg-obj",
+                    "grammar.4sg-obj",
+                    "grammar.1pl-obj",
+                    "grammar.2pl-obj",
+                    "grammar.3pl-obj",
+                    "grammar.4pl-obj"
+                ],
+                [
+                    "grammar.1sg-subj",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "tables.verb.empty"
+                ],
+                [
+                    "grammar.2sg-subj",
+                    "endings.verb.int.2sg-1sg",
+                    "tables.verb.empty",
+                    "endings.verb.int.2sg-3sg",
+                    "tables.verb.empty",
+                    "endings.verb.int.2sg-1pl",
+                    "tables.verb.empty",
+                    "endings.verb.int.2sg-3pl",
+                    "tables.verb.empty"
+                ],
+                [
+                    "grammar.3sg-subj",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "tables.verb.empty"
+                ],
+                [
+                    "grammar.4sg-subj",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "tables.verb.empty"
+                ],
+                [
+                    "grammar.1pl-subj",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "tables.verb.empty"
+                ],
+                [
+                    "grammar.2pl-subj",
+                    "endings.verb.int.2pl-1sg",
+                    "tables.verb.empty",
+                    "endings.verb.int.2pl-3sg",
+                    "tables.verb.empty",
+                    "endings.verb.int.2pl-1pl",
+                    "tables.verb.empty",
+                    "endings.verb.int.2pl-3pl",
+                    "tables.verb.empty"
+                ],
+                [
+                    "grammar.3pl-subj",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "tables.verb.empty"
+                ],
+                [
+                    "grammar.4pl-subj",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "tables.verb.empty"
                 ]
             ]
         }
