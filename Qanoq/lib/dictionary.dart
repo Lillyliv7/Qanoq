@@ -37,31 +37,31 @@ List<String> dictionarySearchType(String type, String term) {
   List<String> done = [];
   int minLength = 9999;
 
-  for (int i = 0; i < kalEngObj['entries'].length; i++) {
-    if (kalEngObj['entries'][i]['kal'].toLowerCase().startsWith(
-      term.toLowerCase(),
-    )) {
-      if (kalEngTypeToEng(kalEngObj['entries'][i]['type']) ==
-          type.toLowerCase() || type == '?') {
-        engOutputs.add(kalEngObj['entries'][i]['eng']);
-        lengths.add(kalEngObj['entries'][i]['kal'].length);
-        if (lengths[lengths.length - 1] < minLength) {
-          minLength = lengths[lengths.length - 1];
-        }
-      }
-    }
-  }
-
-  for (int i = 0; i < engOutputs.length; i++) {
-    if (lengths[i] == minLength) {
-      done.add(engOutputs[i]);
+  for (int i = 0; i < roots['roots'].length; i++) {
+    if (roots['roots'][i]['form'] == term.toLowerCase()) {
+      done.add(roots['roots'][i]['meaning']);
     }
   }
 
   if (done.isEmpty) {
-    for (int i = 0; i < roots['roots'].length; i++) {
-      if (roots['roots'][i]['form'] == term.toLowerCase()) {
-        done.add(roots['roots'][i]['meaning']);
+    for (int i = 0; i < kalEngObj['entries'].length; i++) {
+      if (kalEngObj['entries'][i]['kal'].toLowerCase().startsWith(
+        term.toLowerCase(),
+      )) {
+        if (kalEngTypeToEng(kalEngObj['entries'][i]['type']) ==
+            type.toLowerCase() || type == '?') {
+          engOutputs.add(kalEngObj['entries'][i]['eng']);
+          lengths.add(kalEngObj['entries'][i]['kal'].length);
+          if (lengths[lengths.length - 1] < minLength) {
+            minLength = lengths[lengths.length - 1];
+          }
+        }
+      }
+    }
+
+    for (int i = 0; i < engOutputs.length; i++) {
+      if (lengths[i] == minLength) {
+        done.add(engOutputs[i]);
       }
     }
   }

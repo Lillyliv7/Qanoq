@@ -464,6 +464,260 @@
             "tag": "endings.verb.int.3pl",
             "analyzer": "V + Int + 3Pl",
             "mofo": "V{(p)pat}"
+        },
+
+
+        {
+            "tag": "endings.verb.imp.1sg",
+            "analyzer": "V + Imp + 1Sg",
+            "mofo": "V{langa}"
+        },
+        {
+            "tag": "endings.verb.imp.2sg",
+            "analyzer": "V + Imp + 2Sg",
+            "mofo": "V{-git}, V{na}"
+        },
+        {
+            "tag": "endings.verb.imp.3sg",
+            "analyzer": "V + Imp + 3Sg",
+            "mofo": "V{li}"
+        },
+        {
+            "tag": "endings.verb.imp.1pl",
+            "analyzer": "V + Imp + 1Pl",
+            "mofo": "V{ta}, V{lata}"
+        },
+        {
+            "tag": "endings.verb.imp.2pl",
+            "analyzer": "V + Imp + 2Pl",
+            "mofo": "V{-gitsi}"
+        },
+        {
+            "tag": "endings.verb.imp.3pl",
+            "analyzer": "V + Imp + 3Pl",
+            "mofo": "V{lit}"
+        },
+
+
+        {
+            "tag": "endings.verb.cont.1sg",
+            "analyzer": "V + Cont + 1Sg",
+            "mofo": "V{(l)lunga}"
+        },
+        {
+            "tag": "endings.verb.cont.2sg",
+            "analyzer": "V + Cont + 2Sg",
+            "mofo": "V{(l)lutit}"
+        },
+        {
+            "tag": "endings.verb.cont.4sg",
+            "analyzer": "V + Cont + 4Sg",
+            "mofo": "V{(l)luni}"
+        },
+        {
+            "tag": "endings.verb.cont.1pl",
+            "analyzer": "V + Cont + 1Pl",
+            "mofo": "V{(l)luta}"
+        },
+        {
+            "tag": "endings.verb.cont.2pl",
+            "analyzer": "V + Cont + 2Pl",
+            "mofo": "V{(l)lusi}"
+        },
+        {
+            "tag": "endings.verb.cont.4pl",
+            "analyzer": "V + Cont + 4Pl",
+            "mofo": "V{(l)lutik}"
+        },
+
+
+        {
+            "tag": "endings.verb.contneg.1sg",
+            "analyzer": "V + ContNeg + 1Sg",
+            "mofo": "V{nanga}"
+        },
+        {
+            "tag": "endings.verb.contneg.2sg",
+            "analyzer": "V + ContNeg + 2Sg",
+            "mofo": "V{natit}, V{nak}"
+        },
+        {
+            "tag": "endings.verb.contneg.4sg",
+            "analyzer": "V + ContNeg + 4Sg",
+            "mofo": "V{nani}, V{gani}"
+        },
+        {
+            "tag": "endings.verb.contneg.1pl",
+            "analyzer": "V + ContNeg + 1Pl",
+            "mofo": "V{nata}, V{gata}"
+        },
+        {
+            "tag": "endings.verb.contneg.2pl",
+            "analyzer": "V + ContNeg + 2Pl",
+            "mofo": "V{nasi}, V{gasi}"
+        },
+        {
+            "tag": "endings.verb.contneg.4pl",
+            "analyzer": "V + ContNeg + 4Pl",
+            "mofo": "V{natik}, V{gatik}"
+        },
+
+
+        {
+            "tag": "endings.verb.par.1sg",
+            "analyzer": "V + Par + 1Sg",
+            "mofo": "V{ðunga}"
+        },
+        {
+            "tag": "endings.verb.par.2sg",
+            "analyzer": "V + Par + 2Sg",
+            "mofo": "V{ðutit}"
+        },
+        {
+            "tag": "endings.verb.par.3sg",
+            "analyzer": "V + Par + 3Sg",
+            "mofo": "V{ðoq}"
+        },
+        {
+            "tag": "endings.verb.par.1pl",
+            "analyzer": "V + Par + 1Pl",
+            "mofo": "V{ðugut}"
+        },
+        {
+            "tag": "endings.verb.par.2pl",
+            "analyzer": "V + Par + 2Pl",
+            "mofo": "V{ðusi}"
+        },
+        {
+            "tag": "endings.verb.par.3pl",
+            "analyzer": "V + Par + 3Pl",
+            "mofo": "V{ðut}"
+        },
+
+
+        {
+            "tag": "endings.verb.cau.1sg",
+            "analyzer": "V + Cau + 1Sg",
+            "mofo": "V{gaŋa}"
+        },
+        {
+            "tag": "endings.verb.cau.2sg",
+            "analyzer": "V + Cau + 2Sg",
+            "mofo": "V{gavit}"
+        },
+        {
+            "tag": "endings.verb.cau.3sg",
+            "analyzer": "V + Cau + 3Sg",
+            "mofo": "V{(m)mat}"
+        },
+        {
+            "tag": "endings.verb.cau.4sg",
+            "analyzer": "V + Cau + 4Sg",
+            "mofo": "V{gani}"
+        },
+        {
+            "tag": "endings.verb.cau.1pl",
+            "analyzer": "V + Cau + 1Pl",
+            "mofo": "V{gatta}"
+        },
+        {
+            "tag": "endings.verb.cau.2pl",
+            "analyzer": "V + Cau + 2Pl",
+            "mofo": "V{gassi}"
+        },
+        {
+            "tag": "endings.verb.cau.3pl",
+            "analyzer": "V + Cau + 3Pl",
+            "mofo": "V{(m)mata}"
+        },
+        {
+            "tag": "endings.verb.cau.4pl",
+            "analyzer": "V + Cau + 4Pl",
+            "mofo": "V{gamik}"
+        },
+
+
+        {
+            "tag": "endings.verb.itecau.1sg",
+            "analyzer": "V + IteCau + 1Sg",
+            "mofo": "V{gaaŋama}"
+        },
+        {
+            "tag": "endings.verb.itecau.2sg",
+            "analyzer": "V + IteCau + 2Sg",
+            "mofo": "V{gaaŋavit}"
+        },
+        {
+            "tag": "endings.verb.itecau.3sg",
+            "analyzer": "V + IteCau + 3Sg",
+            "mofo": "V{gaaŋat}"
+        },
+        {
+            "tag": "endings.verb.itecau.4sg",
+            "analyzer": "V + IteCau + 4Sg",
+            "mofo": "V{gaaŋami}"
+        },
+        {
+            "tag": "endings.verb.itecau.1pl",
+            "analyzer": "V + IteCau + 1Pl",
+            "mofo": "V{gaaŋatta}"
+        },
+        {
+            "tag": "endings.verb.itecau.2pl",
+            "analyzer": "V + IteCau + 2Pl",
+            "mofo": "V{gaaŋassi}"
+        },
+        {
+            "tag": "endings.verb.itecau.3pl",
+            "analyzer": "V + IteCau + 3Pl",
+            "mofo": "V{gaaŋata}"
+        },
+        {
+            "tag": "endings.verb.itecau.4pl",
+            "analyzer": "V + IteCau + 4Pl",
+            "mofo": "V{gaaŋamik}"
+        },
+
+
+        {
+            "tag": "endings.verb.con.1sg",
+            "analyzer": "V + Con + 1Sg",
+            "mofo": "V{guma}"
+        },
+        {
+            "tag": "endings.verb.con.2sg",
+            "analyzer": "V + Con + 2Sg",
+            "mofo": "V{guit}"
+        },
+        {
+            "tag": "endings.verb.con.3sg",
+            "analyzer": "V + Con + 3Sg",
+            "mofo": "V{(p)pat}"
+        },
+        {
+            "tag": "endings.verb.con.4sg",
+            "analyzer": "V + Con + 4Sg",
+            "mofo": "V{guni}"
+        },
+        {
+            "tag": "endings.verb.con.1pl",
+            "analyzer": "V + Con + 1Pl",
+            "mofo": "V{gutta}"
+        },
+        {
+            "tag": "endings.verb.con.2pl",
+            "analyzer": "V + Con + 2Pl",
+            "mofo": "V{gussi}"
+        },
+        {
+            "tag": "endings.verb.con.3pl",
+            "analyzer": "V + Con + 3Pl",
+            "mofo": "V{(p)pata}"
+        },
+        {
+            "tag": "endings.verb.con.4pl",
+            "analyzer": "V + Con + 4Pl",
+            "mofo": "V{gunik}"
         }
     ],
     "tables": [
@@ -503,6 +757,122 @@
                     "endings.noun.ins.pl",
                     "endings.noun.equ.pl",
                     "endings.noun.via.pl"
+                ]
+            ]
+        },
+        {
+            "title": "tables.verb.title",
+            "geometry": [10, 9],
+            "table": [
+                [
+                    "tables.verb.title",
+                    "grammar.1sg",
+                    "grammar.2sg",
+                    "grammar.3sg",
+                    "grammar.4sg",
+                    "grammar.1pl",
+                    "grammar.2pl",
+                    "grammar.3pl",
+                    "grammar.4pl"
+                ],
+                [
+                    "tables.verb.ind",
+                    "endings.verb.ind.1sg",
+                    "endings.verb.ind.2sg",
+                    "endings.verb.ind.3sg",
+                    "tables.verb.empty",
+                    "endings.verb.ind.1pl",
+                    "endings.verb.ind.2pl",
+                    "endings.verb.ind.3pl",
+                    "tables.verb.empty"
+                ],
+                [
+                    "tables.verb.int",
+                    "tables.verb.empty",
+                    "endings.verb.int.2sg",
+                    "endings.verb.int.3sg",
+                    "tables.verb.empty",
+                    "tables.verb.empty",
+                    "endings.verb.int.2pl",
+                    "endings.verb.int.3pl",
+                    "tables.verb.empty"
+                ],
+                [
+                    "tables.verb.imp",
+                    "endings.verb.imp.1sg",
+                    "endings.verb.imp.2sg",
+                    "endings.verb.imp.3sg",
+                    "tables.verb.empty",
+                    "endings.verb.imp.1pl",
+                    "endings.verb.imp.2pl",
+                    "endings.verb.imp.3pl",
+                    "tables.verb.empty"
+                ],
+                [
+                    "tables.verb.cont",
+                    "endings.verb.cont.1sg",
+                    "endings.verb.cont.2sg",
+                    "tables.verb.empty",
+                    "endings.verb.cont.4sg",
+                    "endings.verb.cont.1pl",
+                    "endings.verb.cont.2pl",
+                    "tables.verb.empty",
+                    "endings.verb.cont.4pl"
+                ],
+                [
+                    "tables.verb.contneg",
+                    "endings.verb.contneg.1sg",
+                    "endings.verb.contneg.2sg",
+                    "tables.verb.empty",
+                    "endings.verb.contneg.4sg",
+                    "endings.verb.contneg.1pl",
+                    "endings.verb.contneg.2pl",
+                    "tables.verb.empty",
+                    "endings.verb.contneg.4pl"
+                ],
+                [
+                    "tables.verb.par",
+                    "endings.verb.par.1sg",
+                    "endings.verb.par.2sg",
+                    "endings.verb.par.3sg",
+                    "tables.verb.empty",
+                    "endings.verb.par.1pl",
+                    "endings.verb.par.2pl",
+                    "endings.verb.par.3pl",
+                    "tables.verb.empty"
+                ],
+                [
+                    "tables.verb.cau",
+                    "endings.verb.cau.1sg",
+                    "endings.verb.cau.2sg",
+                    "endings.verb.cau.3sg",
+                    "endings.verb.cau.4sg",
+                    "endings.verb.cau.1pl",
+                    "endings.verb.cau.2pl",
+                    "endings.verb.cau.3pl",
+                    "endings.verb.cau.4pl"
+                ],
+                [
+                    "tables.verb.itecau",
+                    "endings.verb.itecau.1sg",
+                    "endings.verb.itecau.2sg",
+                    "endings.verb.itecau.3sg",
+                    "endings.verb.itecau.4sg",
+                    "endings.verb.itecau.1pl",
+                    "endings.verb.itecau.2pl",
+                    "endings.verb.itecau.3pl",
+                    "endings.verb.itecau.4pl"
+                ],
+                [
+                    "tables.verb.con",
+                    "endings.verb.con.1sg",
+                    "endings.verb.con.2sg",
+                    "endings.verb.con.3sg",
+                    "endings.verb.con.4sg",
+                    "endings.verb.con.1pl",
+                    "endings.verb.con.2pl",
+                    "endings.verb.con.3pl",
+                    "endings.verb.con.4pl"
                 ]
             ]
         }
