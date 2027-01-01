@@ -53,7 +53,8 @@
         {
             "a": "TAR",
             "t": "vv",
-            "m": "V{ðaq}V"
+            "m": "V{ðaq}V",
+            "es": "Muestra que el acción pasa mas que una vez."
         },
         {
             "a": "JAAR",
@@ -74,6 +75,11 @@
             "a": "NGAJAP",
             "t": "vv",
             "m": "V{-ŋajak}V"
+        },
+        {
+            "a": "QQA",
+            "t": "vv",
+            "m": "V{ŋqa}V"
         },
         {
             "a": "NIR",

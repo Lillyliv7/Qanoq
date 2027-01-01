@@ -1,6 +1,12 @@
 {
     "entries": [
         {
+            "kal": "aak",
+            "type": "taggit",
+            "eng": "blood",
+            "esp": "la sangre"
+        },
+        {
             "kal": "aapakorpoq",
             "type": "oqaluut susaatsoq",
             "eng": "has heretical religious ideas"
@@ -3878,7 +3884,8 @@
         {
             "kal": "allakkat",
             "type": "taggit qasseersiut",
-            "eng": "letter; note; something written"
+            "eng": "letter; note; something written",
+            "esp": "una carta; algo que fue escrito"
         },
         {
             "kal": "Allakkat Illernartut",
@@ -5683,17 +5690,20 @@
         {
             "kal": "angerlarpoq",
             "type": "oqaluut susaatsoq",
-            "eng": "goes home"
+            "eng": "goes home",
+            "esp": "vuelva a casa"
         },
         {
             "kal": "angerlarserpoq",
             "type": "oqaluut susaatsoq",
-            "eng": "is homesick"
+            "eng": "is homesick",
+            "esp": "quiere volver a casa"
         },
         {
             "kal": "angerlarsimaffik",
             "type": "taggit",
-            "eng": "home"
+            "eng": "home",
+            "esp": "el hogar; la casa"
         },
         {
             "kal": "angerlarsimaffimmi peqqissaasoq",
@@ -10921,9 +10931,16 @@
             "eng": "librarian"
         },
         {
+            "kal": "atuagaq",
+            "type": "taggit",
+            "eng": "book",
+            "esp": "un libro"
+        },
+        {
             "kal": "atuakkat",
             "type": "taggit qasseersiut",
-            "eng": "book; books"
+            "eng": "books; book (archaic)",
+            "esp": "unos libros; un libro (arcaico)"
         },
         {
             "kal": "atuakkat kalaallisuut",
@@ -11063,12 +11080,8 @@
         {
             "kal": "atuarpoq",
             "type": "oqaluut susaatsoq",
-            "eng": "goes to school; is in school"
-        },
-        {
-            "kal": "atuarpoq",
-            "type": "oqaluut susaatsoq",
-            "eng": "reads"
+            "eng": "is reading; is studying; is at school",
+            "esp": "lee algo; estudia; está en la escuela"
         },
         {
             "kal": "atuartartoq",
@@ -22475,7 +22488,7 @@
         {
             "kal": "Inuit",
             "type": "taggit qasseersiut",
-            "eng": "Inuit; Eskimos"
+            "eng": "Inuit"
         },
         {
             "kal": "inuit kisinneqarnerat",
@@ -22490,7 +22503,8 @@
         {
             "kal": "inuk",
             "type": "taggit",
-            "eng": "human being"
+            "eng": "human being; person",
+            "esp": "una persona"
         },
         {
             "kal": "inuk nalinginnaasoq",
@@ -34075,7 +34089,8 @@
         {
             "kal": "mannik",
             "type": "taggit",
-            "eng": "egg"
+            "eng": "egg",
+            "esp": "un huevo"
         },
         {
             "kal": "manniliarpoq",
@@ -44465,7 +44480,8 @@
         {
             "kal": "nuna",
             "type": "taggit",
-            "eng": "land; country ¶ domicile ⇒"
+            "eng": "land; country",
+            "esp": "la tierra; un país"
         },
         {
             "kal": "nuna allanngutsaaliugaq",
@@ -44660,7 +44676,8 @@
         {
             "kal": "nunaqarpoq",
             "type": "oqaluut susaatsoq",
-            "eng": "lives; dwells"
+            "eng": "lives; dwells -> Nuummi nunaqarpoq: He lives in Nuuk",
+            "esp": "vive; tiene casa -> Nuummi nunaqarpoq: Vive en Nuuk"
         },
         {
             "kal": "nunaqavissoq",
@@ -44685,7 +44702,8 @@
         {
             "kal": "nunarsuaq",
             "type": "taggit",
-            "eng": "the earth; planet earth"
+            "eng": "the earth; planet earth",
+            "esp": "el mundo; la tierra"
         },
         {
             "kal": "nunarsuarmik kaajallaaneq",
@@ -45506,7 +45524,8 @@
         {
             "kal": "oqaaseqatigiit",
             "type": "taggit qasseersiut",
-            "eng": "sentence; clause"
+            "eng": "sentence; clause",
+            "esp": "una oración; una cláusula"
         },
         {
             "kal": "oqaaseqatigiit annerit",
@@ -54902,7 +54921,8 @@
         {
             "kal": "punneq",
             "type": "taggit",
-            "eng": "butter"
+            "eng": "butter",
+            "esp": "la mantequilla"
         },
         {
             "kal": "punnerpaa",
@@ -68777,7 +68797,8 @@
         {
             "kal": "silarsuaq",
             "type": "taggit",
-            "eng": "the world"
+            "eng": "the world; the universe",
+            "esp": "el mundo; el universo"
         },
         {
             "kal": "silarsuarmiut",
