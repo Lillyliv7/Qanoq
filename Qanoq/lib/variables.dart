@@ -14,6 +14,7 @@ var uiStrings;
 var preferences;
 var endings;
 var roots;
+var language;
 List<CacheEntry> cache = [];
 var uiColor = Colors.green;
 StreamController<bool> darkModeStream = StreamController();

@@ -80,8 +80,486 @@
             "analyzer": "N + Aeq + Pl",
             "mofo": "N{tut}"
         },
-
-
+        {
+            "tag": "endings.noun.loc.1sg-sg",
+            "analyzer": "N + Lok + Sg + 1SgPoss",
+            "mofo": "N{nni}"
+        },
+        {
+            "tag": "endings.noun.loc.1sg-pl",
+            "analyzer": "N + Lok + Pl + 1SgPoss",
+            "mofo": "N{nni}"
+        },
+        {
+            "tag": "endings.noun.loc.2sg-sg",
+            "analyzer": "N + Lok + Sg + 2SgPoss",
+            "mofo": "N{nni}"
+        },
+        {
+            "tag": "endings.noun.loc.2sg-pl",
+            "analyzer": "N + Lok + Pl + 2SgPoss",
+            "mofo": "N{nni}"
+        },
+        {
+            "tag": "endings.noun.loc.3sg-sg",
+            "analyzer": "N + Lok + Sg + 3SgPoss",
+            "mofo": "N{-ani}"
+        },
+        {
+            "tag": "endings.noun.loc.3sg-pl",
+            "analyzer": "N + Lok + Pl + 3SgPoss",
+            "mofo": "N{-ini}"
+        },
+        {
+            "tag": "endings.noun.loc.4sg-sg",
+            "analyzer": "N + Lok + Sg + 4SgPoss",
+            "mofo": "N{mini}"
+        },
+        {
+            "tag": "endings.noun.loc.4sg-pl",
+            "analyzer": "N + Lok + Pl + 4SgPoss",
+            "mofo": "N{-mini}"
+        },
+        {
+            "tag": "endings.noun.loc.1pl-sg",
+            "analyzer": "N + Lok + Sg + 1PlPoss",
+            "mofo": "N{tsinni}"
+        },
+        {
+            "tag": "endings.noun.loc.1pl-pl",
+            "analyzer": "N + Lok + Pl + 1PlPoss",
+            "mofo": "N{tsinni}"
+        },
+        {
+            "tag": "endings.noun.loc.2pl-sg",
+            "analyzer": "N + Lok + Sg + 2PlPoss",
+            "mofo": "N{ssinni}"
+        },
+        {
+            "tag": "endings.noun.loc.2pl-pl",
+            "analyzer": "N + Lok + Pl + 2PlPoss",
+            "mofo": "N{ssinni}"
+        },
+        {
+            "tag": "endings.noun.loc.3pl-sg",
+            "analyzer": "N + Lok + Sg + 3PlPoss",
+            "mofo": "N{-anni}"
+        },
+        {
+            "tag": "endings.noun.loc.3pl-pl",
+            "analyzer": "N + Lok + Pl + 3PlPoss",
+            "mofo": "N{-anni}, N{-ini}"
+        },
+        {
+            "tag": "endings.noun.loc.4pl-sg",
+            "analyzer": "N + Lok + Sg + 4PlPoss",
+            "mofo": "N{minni}"
+        },
+        {
+            "tag": "endings.noun.loc.4pl-pl",
+            "analyzer": "N + Lok + Pl + 4PlPoss",
+            "mofo": "N{-minni}"
+        },
+        {
+            "tag": "endings.noun.ins.1sg-sg",
+            "analyzer": "N + Ins + Sg + 1SgPoss",
+            "mofo": "N{mnik}"
+        },
+        {
+            "tag": "endings.noun.ins.1sg-pl",
+            "analyzer": "N + Ins + Pl + 1SgPoss",
+            "mofo": "N{mnik}"
+        },
+        {
+            "tag": "endings.noun.ins.2sg-sg",
+            "analyzer": "N + Ins + Sg + 2SgPoss",
+            "mofo": "N{mnik}"
+        },
+        {
+            "tag": "endings.noun.ins.2sg-pl",
+            "analyzer": "N + Ins + Pl + 2SgPoss",
+            "mofo": "N{mnik}"
+        },
+        {
+            "tag": "endings.noun.ins.3sg-sg",
+            "analyzer": "N + Ins + Sg + 3SgPoss",
+            "mofo": "N{-anik}"
+        },
+        {
+            "tag": "endings.noun.ins.3sg-pl",
+            "analyzer": "N + Ins + Pl + 3SgPoss",
+            "mofo": "N{-inik}"
+        },
+        {
+            "tag": "endings.noun.ins.4sg-sg",
+            "analyzer": "N + Ins + Sg + 4SgPoss",
+            "mofo": "N{minuk}"
+        },
+        {
+            "tag": "endings.noun.ins.4sg-pl",
+            "analyzer": "N + Ins + Pl + 4SgPoss",
+            "mofo": "N{-minuk}"
+        },
+        {
+            "tag": "endings.noun.ins.1pl-sg",
+            "analyzer": "N + Ins + Sg + 1PlPoss",
+            "mofo": "N{tsinnik}"
+        },
+        {
+            "tag": "endings.noun.ins.1pl-pl",
+            "analyzer": "N + Ins + Pl + 1PlPoss",
+            "mofo": "N{tsinnik}"
+        },
+        {
+            "tag": "endings.noun.ins.2pl-sg",
+            "analyzer": "N + Ins + Sg + 2PlPoss",
+            "mofo": "N{ssinnik}"
+        },
+        {
+            "tag": "endings.noun.ins.2pl-pl",
+            "analyzer": "N + Ins + Pl + 2PlPoss",
+            "mofo": "N{ssinnik}"
+        },
+        {
+            "tag": "endings.noun.ins.3pl-sg",
+            "analyzer": "N + Ins + Sg + 3PlPoss",
+            "mofo": "N{-annik}"
+        },
+        {
+            "tag": "endings.noun.ins.3pl-pl",
+            "analyzer": "N + Ins + Pl + 3PlPoss",
+            "mofo": "N{-annik}, N{-inik}"
+        },
+        {
+            "tag": "endings.noun.ins.4pl-sg",
+            "analyzer": "N + Ins + Sg + 4PlPoss",
+            "mofo": "N{minnik}"
+        },
+        {
+            "tag": "endings.noun.ins.4pl-pl",
+            "analyzer": "N + Ins + Pl + 4PlPoss",
+            "mofo": "N{minnik}"
+        },
+        {
+            "tag": "endings.noun.abl.1sg-sg",
+            "analyzer": "N + Abl + Sg + 1SgPoss",
+            "mofo": "N{nnit}"
+        },
+        {
+            "tag": "endings.noun.abl.1sg-pl",
+            "analyzer": "N + Abl + Pl + 1SgPoss",
+            "mofo": "N{nnit}"
+        },
+        {
+            "tag": "endings.noun.abl.2sg-sg",
+            "analyzer": "N + Abl + Sg + 2SgPoss",
+            "mofo": "N{nnit}"
+        },
+        {
+            "tag": "endings.noun.abl.2sg-pl",
+            "analyzer": "N + Abl + Pl + 2SgPoss",
+            "mofo": "N{nnit}"
+        },
+        {
+            "tag": "endings.noun.abl.3sg-sg",
+            "analyzer": "N + Abl + Sg + 3SgPoss",
+            "mofo": "N{-anit}"
+        },
+        {
+            "tag": "endings.noun.abl.3sg-pl",
+            "analyzer": "N + Abl + Pl + 3SgPoss",
+            "mofo": "N{-init}"
+        },
+        {
+            "tag": "endings.noun.abl.4sg-sg",
+            "analyzer": "N + Abl + Sg + 4SgPoss",
+            "mofo": "N{minit}"
+        },
+        {
+            "tag": "endings.noun.abl.4sg-pl",
+            "analyzer": "N + Abl + Pl + 4SgPoss",
+            "mofo": "N{-minit}"
+        },
+        {
+            "tag": "endings.noun.abl.1pl-sg",
+            "analyzer": "N + Abl + Sg + 1PlPoss",
+            "mofo": "N{tsinnit}"
+        },
+        {
+            "tag": "endings.noun.abl.1pl-pl",
+            "analyzer": "N + Abl + Pl + 1PlPoss",
+            "mofo": "N{tsinnit}"
+        },
+        {
+            "tag": "endings.noun.abl.2pl-sg",
+            "analyzer": "N + Abl + Sg + 2PlPoss",
+            "mofo": "N{ssinnit}"
+        },
+        {
+            "tag": "endings.noun.abl.2pl-pl",
+            "analyzer": "N + Abl + Pl + 2PlPoss",
+            "mofo": "N{ssinnit}"
+        },
+        {
+            "tag": "endings.noun.abl.3pl-sg",
+            "analyzer": "N + Abl + Sg + 3PlPoss",
+            "mofo": "N{-annit}"
+        },
+        {
+            "tag": "endings.noun.abl.3pl-pl",
+            "analyzer": "N + Abl + Pl + 3PlPoss",
+            "mofo": "N{-annit}, N{-init}"
+        },
+        {
+            "tag": "endings.noun.abl.4pl-sg",
+            "analyzer": "N + Abl + Sg + 4PlPoss",
+            "mofo": "N{minnit}"
+        },
+        {
+            "tag": "endings.noun.abl.4pl-pl",
+            "analyzer": "N + Abl + Pl + 4PlPoss",
+            "mofo": "N{-minnit}"
+        },
+        {
+            "tag": "endings.noun.all.1sg-sg",
+            "analyzer": "N + Trm + Sg + 1SgPoss",
+            "mofo": "N{nnut}"
+        },
+        {
+            "tag": "endings.noun.all.1sg-pl",
+            "analyzer": "N + Trm + Pl + 1SgPoss",
+            "mofo": "N{nnut}"
+        },
+        {
+            "tag": "endings.noun.all.2sg-sg",
+            "analyzer": "N + Trm + Sg + 2SgPoss",
+            "mofo": "N{nnut}"
+        },
+        {
+            "tag": "endings.noun.all.2sg-pl",
+            "analyzer": "N + Trm + Pl + 2SgPoss",
+            "mofo": "N{nnut}"
+        },
+        {
+            "tag": "endings.noun.all.3sg-sg",
+            "analyzer": "N + Trm + Sg + 3SgPoss",
+            "mofo": "N{-anut}"
+        },
+        {
+            "tag": "endings.noun.all.3sg-pl",
+            "analyzer": "N + Trm + Pl + 3SgPoss",
+            "mofo": "N{-inut}"
+        },
+        {
+            "tag": "endings.noun.all.4sg-sg",
+            "analyzer": "N + Trm + Sg + 4SgPoss",
+            "mofo": "N{minut}"
+        },
+        {
+            "tag": "endings.noun.all.4sg-pl",
+            "analyzer": "N + Trm + Pl + 4SgPoss",
+            "mofo": "N{-minut}"
+        },
+        {
+            "tag": "endings.noun.all.1pl-sg",
+            "analyzer": "N + Trm + Sg + 1PlPoss",
+            "mofo": "N{tsinnut}"
+        },
+        {
+            "tag": "endings.noun.all.1pl-pl",
+            "analyzer": "N + Trm + Pl + 1PlPoss",
+            "mofo": "N{tsinnut}"
+        },
+        {
+            "tag": "endings.noun.all.2pl-sg",
+            "analyzer": "N + Trm + Sg + 2PlPoss",
+            "mofo": "N{ssinnut}"
+        },
+        {
+            "tag": "endings.noun.all.2pl-pl",
+            "analyzer": "N + Trm + Pl + 2PlPoss",
+            "mofo": "N{ssinnut}"
+        },
+        {
+            "tag": "endings.noun.all.3pl-sg",
+            "analyzer": "N + Trm + Sg + 3PlPoss",
+            "mofo": "N{-annut}"
+        },
+        {
+            "tag": "endings.noun.all.3pl-pl",
+            "analyzer": "N + Trm + Pl + 3PlPoss",
+            "mofo": "N{-annut}, N{-inut}"
+        },
+        {
+            "tag": "endings.noun.all.4pl-sg",
+            "analyzer": "N + Trm + Sg + 4PlPoss",
+            "mofo": "N{minnut}"
+        },
+        {
+            "tag": "endings.noun.all.4pl-pl",
+            "analyzer": "N + Trm + Pl + 4PlPoss",
+            "mofo": "N{-minnut}"
+        },
+        {
+            "tag": "endings.noun.via.1sg-sg",
+            "analyzer": "N + Via + Sg + 1SgPoss",
+            "mofo": "N{kkut}"
+        },
+        {
+            "tag": "endings.noun.via.1sg-pl",
+            "analyzer": "N + Via + Pl + 1SgPoss",
+            "mofo": "N{kkut}"
+        },
+        {
+            "tag": "endings.noun.via.2sg-sg",
+            "analyzer": "N + Via + Sg + 2SgPoss",
+            "mofo": "N{kkut}"
+        },
+        {
+            "tag": "endings.noun.via.2sg-pl",
+            "analyzer": "N + Via + Pl + 2SgPoss",
+            "mofo": "N{kkut}"
+        },
+        {
+            "tag": "endings.noun.via.3sg-sg",
+            "analyzer": "N + Via + Sg + 3SgPoss",
+            "mofo": "N{-agut}"
+        },
+        {
+            "tag": "endings.noun.via.3sg-pl",
+            "analyzer": "N + Via + Pl + 3SgPoss",
+            "mofo": "N{-igut}"
+        },
+        {
+            "tag": "endings.noun.via.4sg-sg",
+            "analyzer": "N + Via + Sg + 4SgPoss",
+            "mofo": "N{migut}"
+        },
+        {
+            "tag": "endings.noun.via.4sg-pl",
+            "analyzer": "N + Via + Pl + 4SgPoss",
+            "mofo": "N{-migut}"
+        },
+        {
+            "tag": "endings.noun.via.1pl-sg",
+            "analyzer": "N + Via + Sg + 1PlPoss",
+            "mofo": "N{tsigut}"
+        },
+        {
+            "tag": "endings.noun.via.1pl-pl",
+            "analyzer": "N + Via + Pl + 1PlPoss",
+            "mofo": "N{tsigut}"
+        },
+        {
+            "tag": "endings.noun.via.2pl-sg",
+            "analyzer": "N + Via + Sg + 2PlPoss",
+            "mofo": "N{ssigut}"
+        },
+        {
+            "tag": "endings.noun.via.2pl-pl",
+            "analyzer": "N + Via + Pl + 2PlPoss",
+            "mofo": "N{ssigut}"
+        },
+        {
+            "tag": "endings.noun.via.3pl-sg",
+            "analyzer": "N + Via + Sg + 3PlPoss",
+            "mofo": "N{-atigut}"
+        },
+        {
+            "tag": "endings.noun.via.3pl-pl",
+            "analyzer": "N + Via + Pl + 3PlPoss",
+            "mofo": "N{-atigut}, N{-igut}"
+        },
+        {
+            "tag": "endings.noun.via.4pl-sg",
+            "analyzer": "N + Via + Sg + 4PlPoss",
+            "mofo": "N{mikkut}"
+        },
+        {
+            "tag": "endings.noun.via.4pl-pl",
+            "analyzer": "N + Via + Pl + 4PlPoss",
+            "mofo": "N{-mikkut}"
+        },
+        {
+            "tag": "endings.noun.equ.1sg-sg",
+            "analyzer": "N + Aeq + Sg + 1SgPoss",
+            "mofo": "N{ttut}"
+        },
+        {
+            "tag": "endings.noun.equ.1sg-pl",
+            "analyzer": "N + Aeq + Pl + 1SgPoss",
+            "mofo": "N{ttut}"
+        },
+        {
+            "tag": "endings.noun.equ.2sg-sg",
+            "analyzer": "N + Aeq + Sg + 2SgPoss",
+            "mofo": "N{ttut}"
+        },
+        {
+            "tag": "endings.noun.equ.2sg-pl",
+            "analyzer": "N + Aeq + Pl + 2SgPoss",
+            "mofo": "N{ttut}"
+        },
+        {
+            "tag": "endings.noun.equ.3sg-sg",
+            "analyzer": "N + Aeq + Sg + 3SgPoss",
+            "mofo": "N{-atut}"
+        },
+        {
+            "tag": "endings.noun.equ.3sg-pl",
+            "analyzer": "N + Aeq + Pl + 3SgPoss",
+            "mofo": "N{-isut}"
+        },
+        {
+            "tag": "endings.noun.equ.4sg-sg",
+            "analyzer": "N + Aeq + Sg + 4SgPoss",
+            "mofo": "N{misut}"
+        },
+        {
+            "tag": "endings.noun.equ.4sg-pl",
+            "analyzer": "N + Aeq + Pl + 4SgPoss",
+            "mofo": "N{-misut}"
+        },
+        {
+            "tag": "endings.noun.equ.1pl-sg",
+            "analyzer": "N + Aeq + Sg + 1PlPoss",
+            "mofo": "N{tsisut}"
+        },
+        {
+            "tag": "endings.noun.equ.1pl-pl",
+            "analyzer": "N + Aeq + Pl + 1PlPoss",
+            "mofo": "N{tsisut}"
+        },
+        {
+            "tag": "endings.noun.equ.2pl-sg",
+            "analyzer": "N + Aeq + Sg + 2PlPoss",
+            "mofo": "N{ssisut}"
+        },
+        {
+            "tag": "endings.noun.equ.2pl-pl",
+            "analyzer": "N + Aeq + Pl + 2PlPoss",
+            "mofo": "N{ssisut}"
+        },
+        {
+            "tag": "endings.noun.equ.3pl-sg",
+            "analyzer": "N + Aeq + Sg + 3PlPoss",
+            "mofo": "N{-atut}"
+        },
+        {
+            "tag": "endings.noun.equ.3pl-pl",
+            "analyzer": "N + Aeq + Pl + 3PlPoss",
+            "mofo": "N{-atut}, N{-isut}"
+        },
+        {
+            "tag": "endings.noun.equ.4pl-sg",
+            "analyzer": "N + Aeq + Sg + 4PlPoss",
+            "mofo": "N{mittut}"
+        },
+        {
+            "tag": "endings.noun.equ.4pl-pl",
+            "analyzer": "N + Aeq + Pl + 4PlPoss",
+            "mofo": "N{-mittut}"
+        },
         {
             "tag": "endings.noun.abs.1sg-sg",
             "analyzer": "N + Abs + Sg + 1SgPoss",
@@ -122,10 +600,6 @@
             "analyzer": "N + Abs + Pl + 4SgPoss",
             "mofo": "N{-ni}"
         },
-
-
-
-
         {
             "tag": "endings.noun.abs.1pl-sg",
             "analyzer": "N + Abs + Sg + 1PlPoss",
@@ -154,12 +628,7 @@
         {
             "tag": "endings.noun.abs.3pl-pl",
             "analyzer": "N + Abs + Pl + 3PlPoss",
-            "mofo": "N{-at}"
-        },
-        {
-            "tag": "endings.noun.abs.3pl-pl",
-            "analyzer": "N + Abs + Pl + 3PlPoss",
-            "mofo": "N{-i}"
+            "mofo": "N{-at}, N{-i}"
         },
         {
             "tag": "endings.noun.abs.4pl-sg",
@@ -171,10 +640,6 @@
             "analyzer": "N + Abs + Pl + 4PlPoss",
             "mofo": "N{-tik}"
         },
-
-
-
-
         {
             "tag": "endings.noun.erg.1sg-sg",
             "analyzer": "N + Rel + Sg + 1SgPoss",
@@ -215,10 +680,6 @@
             "analyzer": "N + Rel + Pl + 4SgPoss",
             "mofo": "N{-mi}"
         },
-
-
-
-
         {
             "tag": "endings.noun.erg.1pl-sg",
             "analyzer": "N + Rel + Sg + 1PlPoss",
@@ -259,11 +720,6 @@
             "analyzer": "N + Rel + Pl + 4PlPoss",
             "mofo": "N{-mik}"
         },
-
-
-
-
-
         {
             "tag": "endings.verb.ind.3sg",
             "analyzer": "V + Ind + 3Sg",
@@ -294,8 +750,6 @@
             "analyzer": "V + Ind + 2Pl",
             "mofo": "V{vusi}"
         },
-
-
         {
             "tag": "endings.verb.ind.1sg-2sg",
             "analyzer": "V + Ind + 1Sg + 2SgO",
@@ -331,8 +785,6 @@
             "analyzer": "V + Ind + 3Sg + 3SgO",
             "mofo": "V{vaa}"
         },
-
-
         {
             "tag": "endings.verb.ind.1sg-2pl",
             "analyzer": "V + Ind + 1Sg + 2PlO",
@@ -368,9 +820,6 @@
             "analyzer": "V + Ind + 3Sg + 3PlO",
             "mofo": "V{vai}"
         },
-
-
-
         {
             "tag": "endings.verb.ind.1pl-2sg",
             "analyzer": "V + Ind + 1Pl + 2SgO",
@@ -406,8 +855,6 @@
             "analyzer": "V + Ind + 3Pl + 3SgO",
             "mofo": "V{vaat}"
         },
-
-
         {
             "tag": "endings.verb.ind.1pl-2pl",
             "analyzer": "V + Ind + 1Pl + 2PlO",
@@ -443,8 +890,6 @@
             "analyzer": "V + Ind + 3Pl + 3PlO",
             "mofo": "V{vaat}"
         },
-
-
         {
             "tag": "endings.verb.int.2sg",
             "analyzer": "V + Int + 2Sg",
@@ -505,8 +950,6 @@
             "analyzer": "V + Int + 2Pl + 3PlO",
             "mofo": "V{visigik}"
         },
-
-
         {
             "tag": "endings.verb.imp.1sg",
             "analyzer": "V + Imp + 1Sg",
@@ -537,8 +980,6 @@
             "analyzer": "V + Imp + 3Pl",
             "mofo": "V{lit}"
         },
-
-
         {
             "tag": "endings.verb.cont.1sg",
             "analyzer": "V + Cont + 1Sg",
@@ -569,8 +1010,6 @@
             "analyzer": "V + Cont + 4Pl",
             "mofo": "V{(l)lutik}"
         },
-
-
         {
             "tag": "endings.verb.contneg.1sg",
             "analyzer": "V + ContNeg + 1Sg",
@@ -601,8 +1040,6 @@
             "analyzer": "V + ContNeg + 4Pl",
             "mofo": "V{natik}, V{gatik}"
         },
-
-
         {
             "tag": "endings.verb.par.1sg",
             "analyzer": "V + Par + 1Sg",
@@ -633,8 +1070,6 @@
             "analyzer": "V + Par + 3Pl",
             "mofo": "V{ðut}"
         },
-
-
         {
             "tag": "endings.verb.cau.1sg",
             "analyzer": "V + Cau + 1Sg",
@@ -653,7 +1088,7 @@
         {
             "tag": "endings.verb.cau.4sg",
             "analyzer": "V + Cau + 4Sg",
-            "mofo": "V{gani}"
+            "mofo": "V{gami}"
         },
         {
             "tag": "endings.verb.cau.1pl",
@@ -675,8 +1110,6 @@
             "analyzer": "V + Cau + 4Pl",
             "mofo": "V{gamik}"
         },
-
-
         {
             "tag": "endings.verb.itecau.1sg",
             "analyzer": "V + IteCau + 1Sg",
@@ -717,8 +1150,6 @@
             "analyzer": "V + IteCau + 4Pl",
             "mofo": "V{gaaŋamik}"
         },
-
-
         {
             "tag": "endings.verb.con.1sg",
             "analyzer": "V + Con + 1Sg",
@@ -763,7 +1194,10 @@
     "tables": [
         {
             "title": "tables.noun.title",
-            "geometry": [3, 9],
+            "geometry": [
+                3,
+                9
+            ],
             "table": [
                 [
                     "tables.noun.title",
@@ -801,8 +1235,242 @@
             ]
         },
         {
+            "title": "tables.noun.possessive",
+            "geometry": [
+                3,
+                72
+            ],
+            "table": [
+                [
+                    "grammar.abs",
+                    "grammar.1sg",
+                    "grammar.2sg",
+                    "grammar.3sg",
+                    "grammar.4sg",
+                    "grammar.1pl",
+                    "grammar.2pl",
+                    "grammar.3pl",
+                    "grammar.4pl",
+                    "grammar.erg",
+                    "grammar.1sg",
+                    "grammar.2sg",
+                    "grammar.3sg",
+                    "grammar.4sg",
+                    "grammar.1pl",
+                    "grammar.2pl",
+                    "grammar.3pl",
+                    "grammar.4pl",
+                    "grammar.loc",
+                    "grammar.1sg",
+                    "grammar.2sg",
+                    "grammar.3sg",
+                    "grammar.4sg",
+                    "grammar.1pl",
+                    "grammar.2pl",
+                    "grammar.3pl",
+                    "grammar.4pl",
+                    "grammar.all",
+                    "grammar.1sg",
+                    "grammar.2sg",
+                    "grammar.3sg",
+                    "grammar.4sg",
+                    "grammar.1pl",
+                    "grammar.2pl",
+                    "grammar.3pl",
+                    "grammar.4pl",
+                    "grammar.abl",
+                    "grammar.1sg",
+                    "grammar.2sg",
+                    "grammar.3sg",
+                    "grammar.4sg",
+                    "grammar.1pl",
+                    "grammar.2pl",
+                    "grammar.3pl",
+                    "grammar.4pl",
+                    "grammar.ins",
+                    "grammar.1sg",
+                    "grammar.2sg",
+                    "grammar.3sg",
+                    "grammar.4sg",
+                    "grammar.1pl",
+                    "grammar.2pl",
+                    "grammar.3pl",
+                    "grammar.4pl",
+                    "grammar.equ",
+                    "grammar.1sg",
+                    "grammar.2sg",
+                    "grammar.3sg",
+                    "grammar.4sg",
+                    "grammar.1pl",
+                    "grammar.2pl",
+                    "grammar.3pl",
+                    "grammar.4pl",
+                    "grammar.via",
+                    "grammar.1sg",
+                    "grammar.2sg",
+                    "grammar.3sg",
+                    "grammar.4sg",
+                    "grammar.1pl",
+                    "grammar.2pl",
+                    "grammar.3pl",
+                    "grammar.4pl"
+                ],
+                [
+                    "tables.noun.singular",
+                    "endings.noun.abs.1sg-sg",
+                    "endings.noun.abs.2sg-sg",
+                    "endings.noun.abs.3sg-sg",
+                    "endings.noun.abs.4sg-sg",
+                    "endings.noun.abs.1pl-sg",
+                    "endings.noun.abs.2pl-sg",
+                    "endings.noun.abs.3pl-sg",
+                    "endings.noun.abs.4pl-sg",
+                    "tables.noun.singular",
+                    "endings.noun.erg.1sg-sg",
+                    "endings.noun.erg.2sg-sg",
+                    "endings.noun.erg.3sg-sg",
+                    "endings.noun.erg.4sg-sg",
+                    "endings.noun.erg.1pl-sg",
+                    "endings.noun.erg.2pl-sg",
+                    "endings.noun.erg.3pl-sg",
+                    "endings.noun.erg.4pl-sg",
+                    "tables.noun.singular",
+                    "endings.noun.loc.1sg-sg",
+                    "endings.noun.loc.2sg-sg",
+                    "endings.noun.loc.3sg-sg",
+                    "endings.noun.loc.4sg-sg",
+                    "endings.noun.loc.1pl-sg",
+                    "endings.noun.loc.2pl-sg",
+                    "endings.noun.loc.3pl-sg",
+                    "endings.noun.loc.4pl-sg",
+                    "tables.noun.singular",
+                    "endings.noun.all.1sg-sg",
+                    "endings.noun.all.2sg-sg",
+                    "endings.noun.all.3sg-sg",
+                    "endings.noun.all.4sg-sg",
+                    "endings.noun.all.1pl-sg",
+                    "endings.noun.all.2pl-sg",
+                    "endings.noun.all.3pl-sg",
+                    "endings.noun.all.4pl-sg",
+                    "tables.noun.singular",
+                    "endings.noun.abl.1sg-sg",
+                    "endings.noun.abl.2sg-sg",
+                    "endings.noun.abl.3sg-sg",
+                    "endings.noun.abl.4sg-sg",
+                    "endings.noun.abl.1pl-sg",
+                    "endings.noun.abl.2pl-sg",
+                    "endings.noun.abl.3pl-sg",
+                    "endings.noun.abl.4pl-sg",
+                    "tables.noun.singular",
+                    "endings.noun.ins.1sg-sg",
+                    "endings.noun.ins.2sg-sg",
+                    "endings.noun.ins.3sg-sg",
+                    "endings.noun.ins.4sg-sg",
+                    "endings.noun.ins.1pl-sg",
+                    "endings.noun.ins.2pl-sg",
+                    "endings.noun.ins.3pl-sg",
+                    "endings.noun.ins.4pl-sg",
+                    "tables.noun.singular",
+                    "endings.noun.equ.1sg-sg",
+                    "endings.noun.equ.2sg-sg",
+                    "endings.noun.equ.3sg-sg",
+                    "endings.noun.equ.4sg-sg",
+                    "endings.noun.equ.1pl-sg",
+                    "endings.noun.equ.2pl-sg",
+                    "endings.noun.equ.3pl-sg",
+                    "endings.noun.equ.4pl-sg",
+                    "tables.noun.singular",
+                    "endings.noun.via.1sg-sg",
+                    "endings.noun.via.2sg-sg",
+                    "endings.noun.via.3sg-sg",
+                    "endings.noun.via.4sg-sg",
+                    "endings.noun.via.1pl-sg",
+                    "endings.noun.via.2pl-sg",
+                    "endings.noun.via.3pl-sg",
+                    "endings.noun.via.4pl-sg"
+                ],
+                [
+                    "tables.noun.plural",
+                    "endings.noun.abs.1sg-pl",
+                    "endings.noun.abs.2sg-pl",
+                    "endings.noun.abs.3sg-pl",
+                    "endings.noun.abs.4sg-pl",
+                    "endings.noun.abs.1pl-pl",
+                    "endings.noun.abs.2pl-pl",
+                    "endings.noun.abs.3pl-pl",
+                    "endings.noun.abs.4pl-pl",
+                    "tables.noun.plural",
+                    "endings.noun.erg.1sg-pl",
+                    "endings.noun.erg.2sg-pl",
+                    "endings.noun.erg.3sg-pl",
+                    "endings.noun.erg.4sg-pl",
+                    "endings.noun.erg.1pl-pl",
+                    "endings.noun.erg.2pl-pl",
+                    "endings.noun.erg.3pl-pl",
+                    "endings.noun.erg.4pl-pl",
+                    "tables.noun.plural",
+                    "endings.noun.loc.1sg-pl",
+                    "endings.noun.loc.2sg-pl",
+                    "endings.noun.loc.3sg-pl",
+                    "endings.noun.loc.4sg-pl",
+                    "endings.noun.loc.1pl-pl",
+                    "endings.noun.loc.2pl-pl",
+                    "endings.noun.loc.3pl-pl",
+                    "endings.noun.loc.4pl-pl",
+                    "tables.noun.plural",
+                    "endings.noun.all.1sg-pl",
+                    "endings.noun.all.2sg-pl",
+                    "endings.noun.all.3sg-pl",
+                    "endings.noun.all.4sg-pl",
+                    "endings.noun.all.1pl-pl",
+                    "endings.noun.all.2pl-pl",
+                    "endings.noun.all.3pl-pl",
+                    "endings.noun.all.4pl-pl",
+                    "tables.noun.plural",
+                    "endings.noun.abl.1sg-pl",
+                    "endings.noun.abl.2sg-pl",
+                    "endings.noun.abl.3sg-pl",
+                    "endings.noun.abl.4sg-pl",
+                    "endings.noun.abl.1pl-pl",
+                    "endings.noun.abl.2pl-pl",
+                    "endings.noun.abl.3pl-pl",
+                    "endings.noun.abl.4pl-pl",
+                    "tables.noun.plural",
+                    "endings.noun.ins.1sg-pl",
+                    "endings.noun.ins.2sg-pl",
+                    "endings.noun.ins.3sg-pl",
+                    "endings.noun.ins.4sg-pl",
+                    "endings.noun.ins.1pl-pl",
+                    "endings.noun.ins.2pl-pl",
+                    "endings.noun.ins.3pl-pl",
+                    "endings.noun.ins.4pl-pl",
+                    "tables.noun.plural",
+                    "endings.noun.equ.1sg-pl",
+                    "endings.noun.equ.2sg-pl",
+                    "endings.noun.equ.3sg-pl",
+                    "endings.noun.equ.4sg-pl",
+                    "endings.noun.equ.1pl-pl",
+                    "endings.noun.equ.2pl-pl",
+                    "endings.noun.equ.3pl-pl",
+                    "endings.noun.equ.4pl-pl",
+                    "tables.noun.plural",
+                    "endings.noun.via.1sg-pl",
+                    "endings.noun.via.2sg-pl",
+                    "endings.noun.via.3sg-pl",
+                    "endings.noun.via.4sg-pl",
+                    "endings.noun.via.1pl-pl",
+                    "endings.noun.via.2pl-pl",
+                    "endings.noun.via.3pl-pl",
+                    "endings.noun.via.4pl-pl"
+                ]
+            ]
+        },
+        {
             "title": "tables.verb.title",
-            "geometry": [10, 9],
+            "geometry": [
+                10,
+                9
+            ],
             "table": [
                 [
                     "tables.verb.title",
@@ -918,7 +1586,10 @@
         },
         {
             "title": "tables.verb.ind.transitive",
-            "geometry": [9, 9],
+            "geometry": [
+                9,
+                9
+            ],
             "table": [
                 [
                     "tables.verb.ind",
@@ -1023,7 +1694,10 @@
         },
         {
             "title": "tables.verb.int.transitive",
-            "geometry": [9, 9],
+            "geometry": [
+                9,
+                9
+            ],
             "table": [
                 [
                     "tables.verb.int",

@@ -10,6 +10,7 @@
     "analyzer.title": "Word Lookup",
     "analyzer.htr-description": "A valency reducing affix with multiple forms",
     "tables.noun.title": "Nouns",
+    "tables.noun.possessive": "Possessive nouns",
     "tables.verb.title": "Intransitive verbs",
     "tables.verb.ind.transitive": "Indicative - Transitive",
     "tables.verb.int.transitive": "Interrogative - Transitive",

@@ -3,12 +3,14 @@
         {
             "form": "nuannare",
             "type": "verb",
-            "meaning": "enjoys it; likes it"
+            "eng": "enjoys it; likes it",
+            "esp": "lo disruta"
         },
         {
             "form": "allagaq",
             "type": "noun",
-            "meaning": "letter; something written"
+            "eng": "letter; something written",
+            "esp": "una carta, algo que fue escrito"
         }
     ]
 }

@@ -4,6 +4,16 @@ import 'variables.dart';
 
 const double dictionaryElementHeight = 50;
 
+String _localizedDefinition(dynamic entry) {
+  if (preferences?.getString('Language') == 'Español') {
+    final String? spanishDefinition = entry['esp'] as String?;
+    if (spanishDefinition != null && spanishDefinition.trim().isNotEmpty) {
+      return spanishDefinition;
+    }
+  }
+  return entry['eng'] as String;
+}
+
 String kalEngTypeToEng(String? kalEngType) {
   if (kalEngType == null) {
     return 'unknown';
@@ -39,7 +49,7 @@ List<String> dictionarySearchType(String type, String term) {
 
   for (int i = 0; i < roots['roots'].length; i++) {
     if (roots['roots'][i]['form'] == term.toLowerCase()) {
-      done.add(roots['roots'][i]['meaning']);
+      done.add(_localizedDefinition(roots['roots'][i]));
     }
   }
 
@@ -50,7 +60,7 @@ List<String> dictionarySearchType(String type, String term) {
       )) {
         if (kalEngTypeToEng(kalEngObj['entries'][i]['type']) ==
             type.toLowerCase() || type == '?') {
-          engOutputs.add(kalEngObj['entries'][i]['eng']);
+          engOutputs.add(_localizedDefinition(kalEngObj['entries'][i]));
           lengths.add(kalEngObj['entries'][i]['kal'].length);
           if (lengths[lengths.length - 1] < minLength) {
             minLength = lengths[lengths.length - 1];
@@ -78,7 +88,7 @@ String localDictionarySearchAll(String searchTerm) {
 
   for (int i = 1; i < kalEngObj['entries'].length; i++) {
     if (kalEngObj['entries'][i]['kal'].startsWith(searchTerm)) {
-      toReturn = toReturn + kalEngObj['entries'][i]['eng'] + '; ';
+      toReturn = toReturn + _localizedDefinition(kalEngObj['entries'][i]) + '; ';
     }
   }
 
@@ -123,10 +133,12 @@ class _dictionaryPageState extends State<dictionaryPage> with AutomaticKeepAlive
       String currentKalElement;
       String currentEngElement;
       if (caseSensitive) {
-        currentEngElement = kalEngObj['entries'][i]['eng'];
+        currentEngElement = _localizedDefinition(kalEngObj['entries'][i]);
         currentKalElement = kalEngObj['entries'][i]['kal'];
       } else {
-        currentEngElement = kalEngObj['entries'][i]['eng'].toLowerCase();
+        currentEngElement = _localizedDefinition(
+          kalEngObj['entries'][i],
+        ).toLowerCase();
         currentKalElement = kalEngObj['entries'][i]['kal'].toLowerCase();
       }
 
@@ -154,10 +166,12 @@ class _dictionaryPageState extends State<dictionaryPage> with AutomaticKeepAlive
       String currentKalElement;
       String currentEngElement;
       if (caseSensitive) {
-        currentEngElement = kalEngObj['entries'][i]['eng'];
+        currentEngElement = _localizedDefinition(kalEngObj['entries'][i]);
         currentKalElement = kalEngObj['entries'][i]['kal'];
       } else {
-        currentEngElement = kalEngObj['entries'][i]['eng'].toLowerCase();
+        currentEngElement = _localizedDefinition(
+          kalEngObj['entries'][i],
+        ).toLowerCase();
         currentKalElement = kalEngObj['entries'][i]['kal'].toLowerCase();
       }
 
@@ -173,7 +187,7 @@ class _dictionaryPageState extends State<dictionaryPage> with AutomaticKeepAlive
                   searchTerm,
                 ))) {
           indexes.add({
-            "eng": kalEngObj['entries'][i]['eng'],
+            "eng": _localizedDefinition(kalEngObj['entries'][i]),
             "kal": kalEngObj['entries'][i]['kal'],
             "type": kalEngObj['entries'][i]['type'],
           });
@@ -185,7 +199,7 @@ class _dictionaryPageState extends State<dictionaryPage> with AutomaticKeepAlive
           for (var j in currentEngElementSplit) {
             if (j.startsWith(searchTerm)) {
               indexes.add({
-                "eng": kalEngObj['entries'][i]['eng'],
+                "eng": _localizedDefinition(kalEngObj['entries'][i]),
                 "kal": kalEngObj['entries'][i]['kal'],
                 "type": kalEngObj['entries'][i]['type'],
               });
@@ -195,7 +209,7 @@ class _dictionaryPageState extends State<dictionaryPage> with AutomaticKeepAlive
           for (var j in currentKalElementSplit) {
             if (j.startsWith(searchTerm)) {
               indexes.add({
-                "eng": kalEngObj['entries'][i]['eng'],
+                "eng": _localizedDefinition(kalEngObj['entries'][i]),
                 "kal": kalEngObj['entries'][i]['kal'],
                 "type": kalEngObj['entries'][i]['type'],
               });
@@ -457,9 +471,11 @@ class _dictionaryPageState extends State<dictionaryPage> with AutomaticKeepAlive
                         ),
                         Expanded(
                           child: Tooltip(
-                            message: kalEngObj['entries'][index]['eng'],
+                            message: _localizedDefinition(
+                              kalEngObj['entries'][index],
+                            ),
                             child: Text(
-                              kalEngObj['entries'][index]['eng'],
+                              _localizedDefinition(kalEngObj['entries'][index]),
                               textAlign: TextAlign.end,
                               softWrap: true,
                             ),

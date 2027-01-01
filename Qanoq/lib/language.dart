@@ -12,8 +12,12 @@ Future<void> changeLanguage(String? language) async {
   switch (language) {
     case "English":
       uiStringsPath = 'assets/ui-english.json';
+      language = 'en';
+      break;
     case "Español":
       uiStringsPath = 'assets/ui-spanish.json';
+      language = 'es';
+      break;
   }
 
   if (uiStringsPath == null) {

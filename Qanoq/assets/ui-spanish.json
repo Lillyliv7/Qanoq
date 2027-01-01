@@ -10,6 +10,7 @@
     "analyzer.title": "Búsqueda de Palabras",
     "analyzer.htr-description": "A valency reducing affix with multiple forms",
     "tables.noun.title": "Sustantivos",
+    "tables.noun.possessive": "Sustantivos posesivos",
     "tables.verb.title": "Verbos Intransitivos",
     "tables.verb.ind.transitive": "Indicativo - Transitivo",
     "tables.verb.int.transitive": "Interrogativo - Transitivo",

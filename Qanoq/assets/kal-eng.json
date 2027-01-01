@@ -18938,7 +18938,8 @@
         {
             "kal": "illoqarfik",
             "type": "taggit",
-            "eng": "town; city ¶ illoqarfiup inui ⇒ the people of the town; townspeople"
+            "eng": "town; city ¶ illoqarfiup inui ⇒ the people of the town; townspeople",
+            "esp": "una ciudad"
         },
         {
             "kal": "illoqarfittut ikinngutigisaq",
@@ -18973,7 +18974,8 @@
         {
             "kal": "illu",
             "type": "taggit",
-            "eng": "house"
+            "eng": "house",
+            "esp": "una casa"
         },
         {
             "kal": "illua",
@@ -45468,7 +45470,8 @@
         {
             "kal": "oqaaseq",
             "type": "taggit",
-            "eng": "word"
+            "eng": "word",
+            "esp": "una palabra"
         },
         {
             "kal": "oqaaseq peerpaa",
@@ -46323,7 +46326,8 @@
         {
             "kal": "oqarpoq",
             "type": "oqaluut susaatsoq",
-            "eng": "says; says something; remarks"
+            "eng": "says; says something; remarks",
+            "esp": "dice algo"
         },
         {
             "kal": "oqarsiivaa",
@@ -69753,7 +69757,7 @@
         {
             "kal": "sioqqat",
             "type": "taggit qasseersiut",
-            "eng": "SAND"
+            "eng": "sand"
         },
         {
             "kal": "sioqqat",
@@ -82983,7 +82987,8 @@
         {
             "kal": "ukioq",
             "type": "taggit",
-            "eng": "in the winter; year ¶ ukiut ingerlaneranni ⇒ over the years; during the course of the years"
+            "eng": "in the winter; year ¶ ukiut ingerlaneranni ⇒ over the years; during the course of the years",
+            "esp": "el invierno; el año"
         },
         {
             "kal": "ukioq inunngorfik",
